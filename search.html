@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search | Buffalo</title>
+    <!-- meta:start -->
+    <meta name="description" content="Search Buffalo: find pages on guitar tone, homebrewing recipes and processes, builds and Midrats posts.">
+    <meta name="robots" content="noindex, follow">
+    <link rel="canonical" href="https://buffaloben.com/search.html">
+    <meta property="og:site_name" content="Buffalo">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Search">
+    <meta property="og:description" content="Search Buffalo: find pages on guitar tone, homebrewing recipes and processes, builds and Midrats posts.">
+    <meta property="og:url" content="https://buffaloben.com/search.html">
+    <meta property="og:image" content="https://buffaloben.com/images/ethos.png?v=20261118">
+    <meta property="og:image:width" content="2000">
+    <meta property="og:image:height" content="1962">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <!-- meta:end -->
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Unified stylesheet -->
+    <link rel="stylesheet" href="style.css?v=20261118m">
+
+    <!-- Font Awesome (kept for icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <div class="container header-inner">
+        <a href="index.html" class="logo">
+	    <img src="logo.jpg" alt="Buffalo Logo" class="logo-img">
+	</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="tone.html">Tone</a></li>
+                <li><a href="brews.html">Brews</a></li>
+                <li><a href="builds.html">Builds</a></li>
+                <li><a href="midrats.html">Midrats</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+    <h1 class="page-title">Search</h1>
+    <div class="page-content">
+        <form id="site-search" class="search-form" action="search.html" method="get" role="search">
+            <label for="q" class="visually-hidden">Search the site</label>
+            <input type="search" id="q" name="q" placeholder="Search tone, brews, builds, Midrats…" autocomplete="off" autofocus>
+            <button type="submit" aria-label="Search"><i class="fas fa-magnifying-glass" aria-hidden="true"></i></button>
+        </form>
+        <p id="search-status" class="search-status" role="status" aria-live="polite">Type a word or two to search the site.</p>
+        <ol id="search-results" class="search-results"></ol>
+        <noscript><p>Search needs JavaScript. The <a href="sitemap.xml">sitemap</a> lists every page.</p></noscript>
+    </div>
+</main>
+
+<footer>
+    <div class="container footer-inner">
+        <div>© 2024–2026. All Rights Reserved.</div>
+        <div class="social-links">
+            <a href="https://www.instagram.com/buffalotone" target="_blank" aria-label="Instagram - Buffalo Tone"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.instagram.com/easy_with_it/" target="_blank" aria-label="Instagram - Easy With It"><i class="fab fa-instagram"></i></a>
+            <a href="download/download.html" target="_blank" aria-label="Download"><i class="fas fa-download"></i></a>
+            <a href="search.html" class="search-link" aria-label="Search" title="Search"><i class="fas fa-magnifying-glass"></i></a>
+            <a href="gallery/gallery.html" class="gallery-link" aria-label="Gallery" title="Gallery"><i class="fas fa-images"></i></a>
+        </div>
+    </div>
+</footer>
+<script>
+    // Automatically add 'active' class to the nav link matching the current page
+    document.addEventListener('DOMContentLoaded', function() {
+        const currentPage = location.pathname.split('/').pop() || 'index.html';
+        
+        document.querySelectorAll('nav a').forEach(link => {
+            if (link.getAttribute('href') === currentPage) {
+                link.classList.add('active');
+            }
+        });
+    });
+</script>
+<script src="search.js?v=1" defer></script>
+</body>
+</html>
