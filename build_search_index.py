@@ -38,7 +38,7 @@ for dirpath, dirs, files in os.walk(ROOT):
     rel_dir = os.path.relpath(dirpath, ROOT)
     top = rel_dir.split(os.sep)[0]
     if top in EXCLUDE_DIRS: dirs[:] = []; continue
-    dirs[:] = sorted(d for d in dirs if not d.startswith("."))
+    dirs[:] = sorted(d for d in dirs if not d.startswith(".") and not d.endswith("-preview"))
     for fn in sorted(files):
         if not fn.endswith(".html") or fn in EXCLUDE_FILES: continue
         rel = fn if rel_dir == "." else f"{rel_dir}/{fn}".replace(os.sep, "/")
